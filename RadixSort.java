@@ -6,6 +6,8 @@ public class RadixSort {
 
         int max = getMax(arr);
 
+        for (int exp = 1; max / exp > 0; exp *= 10) {
+        }
     }
 
     private static int getMax(int[] arr) {
